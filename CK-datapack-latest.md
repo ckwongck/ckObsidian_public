@@ -1,13 +1,13 @@
 ---
 title: CK 投資組合最新數據包 (自動每日更新)
-updated: 2026-12-03 22:31:57 HKT
+updated: 2026-12-03 22:32:25 HKT
 source: portfolio_datapack.py (cron 06:00)
 auto: true
 note: 此檔由腳本自動生成，策略筆記請改 CK.md
 ---
 
 === [CK PORTFOLIO MAX DATA PACK v4.1] ===
-* 數據提取時間 (HKT): 2026-12-03 22:31:48
+* 數據提取時間 (HKT): 2026-12-03 22:32:17
 
 ## 一、 賬戶資金與流動性全景 (Liquidity & Buying Power) *v4.1 修復版*
 * Futu 賬戶 (HKD/USD) — OpenD 即時:
@@ -29,20 +29,20 @@ note: 此檔由腳本自動生成，策略筆記請改 CK.md
 ## 二、 實時持倉深度透視 + 微觀結構 X 光 (Full Positions + Micro-Structure) *v4.1*
 | 賬戶 | 代號 | 股數 | 平均成本 | 最新市價 | 市值 | 佔總資產% | 累計P&L | 累計P&L% | IV Rank | Vol/30dAvg | 下次財報 | 數據來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Futu | US.SCHD | 588.0 | 30.206 USD | 35.345 USD | 20783 USD | 5.2% | 3022 USD | 17.0% | 1.6 | 0.07 | - | live-OpenD |
+| Futu | US.SCHD | 588.0 | 30.206 USD | 35.345 USD | 20783 USD | 5.2% | 3022 USD | 17.0% | 0.8 | 0.07 | - | live-OpenD |
 | Futu | US.QQQM | 35.0 | 240.873 USD | 273.565 USD | 9575 USD | 2.4% | 1144 USD | 13.6% | 0.4 | 0.12 | - | live-OpenD |
-| Futu | US.AVGO | 51.0 | 370.35 USD | 341.2 USD | 17401 USD | 4.3% | -1487 USD | -7.9% | 60.8 | 0.04 | - | live-OpenD |
-| Futu | US.AAPL | 56.0 | 305.56 USD | 346.75 USD | 19418 USD | 4.8% | 2307 USD | 13.5% | 29.5 | 0.06 | - | live-OpenD |
-| IB | GRID | 218.0 | 196.402405573 USD | 163.11 USD | 35558 USD | 8.8% | -7258 USD | -17.0% | 0.8 | 0.06 | - | Futu live |
-| IB | PLTR | 227.0 | 131.423413062 USD | 182.4 USD | 41405 USD | 10.3% | 11572 USD | 38.8% | 59.8 | 0.04 | - | Futu live |
-| IB | QQQM | 434.0 | 249.066141779 USD | 273.565 USD | 118727 USD | 29.4% | 10633 USD | 9.8% | 0.4 | 0.12 | - | Futu live |
-| IB | SGOV | 387.0 | 100.683505574 USD | 100.43 USD | 38866 USD | 9.6% | -98 USD | -0.3% | 0.4 | 0.08 | - | Futu live |
-| IB | SPCX | 122.0 | 140.002405574 USD | 139.075 USD | 16967 USD | 4.2% | -113 USD | -0.7% | 0.4 | 0.05 | - | Futu live |
-| IB | URA | 840.0 | 50.432105573 USD | 31.05 USD | 26082 USD | 6.5% | -16281 USD | -38.4% | 0.2 | 0.03 | - | Futu live |
-| IB | VRT | 85.0 | 289.688176106 USD | 206.39 USD | 17543 USD | 4.4% | -7080 USD | -28.8% | 0.8 | 0.03 | - | Futu live |
-| Firstrade | CEG | 29.0 | 272.2 USD | 260.215 USD | 7546 USD | 1.9% | -348 USD | -4.4% | 0.2 | 0.02 | - | Futu live |
-| Firstrade | GEV | 9.0 | 945.0 USD | 835.0 USD | 7515 USD | 1.9% | -990 USD | -11.6% | 0.2 | 0.04 | - | Futu live |
-| Firstrade | QQQM | 86.3518 | 299.4 USD | 273.565 USD | 23623 USD | 5.9% | -2231 USD | -8.6% | 0.4 | 0.12 | - | Futu live |
+| Futu | US.AVGO | 51.0 | 370.35 USD | 341.2 USD | 17401 USD | 4.3% | -1487 USD | -7.9% | 61.1 | 0.04 | - | live-OpenD |
+| Futu | US.AAPL | 56.0 | 305.56 USD | 346.75 USD | 19418 USD | 4.8% | 2307 USD | 13.5% | 28.9 | 0.06 | - | live-OpenD |
+| IB | GRID | 218.0 | 196.402405573 USD | 163.15 USD | 35567 USD | 8.8% | -7249 USD | -16.9% | 0.8 | 0.06 | - | Futu live |
+| IB | PLTR | 227.0 | 131.423413062 USD | 182.705 USD | 41474 USD | 10.3% | 11641 USD | 39.0% | 59.7 | 0.04 | - | Futu live |
+| IB | QQQM | 434.0 | 249.066141779 USD | 273.25 USD | 118590 USD | 29.4% | 10496 USD | 9.7% | 0.4 | 0.12 | - | Futu live |
+| IB | SGOV | 387.0 | 100.683505574 USD | 100.43 USD | 38866 USD | 9.6% | -98 USD | -0.3% | 0.4 | 0.09 | - | Futu live |
+| IB | SPCX | 122.0 | 140.002405574 USD | 139.27 USD | 16991 USD | 4.2% | -89 USD | -0.5% | 0.4 | 0.05 | - | Futu live |
+| IB | URA | 840.0 | 50.432105573 USD | 31.0 USD | 26040 USD | 6.5% | -16323 USD | -38.5% | 0.1 | 0.03 | - | Futu live |
+| IB | VRT | 85.0 | 289.688176106 USD | 205.94 USD | 17505 USD | 4.3% | -7119 USD | -28.9% | 0.8 | 0.03 | - | Futu live |
+| Firstrade | CEG | 29.0 | 272.2 USD | 262.4 USD | 7610 USD | 1.9% | -284 USD | -3.6% | 0.4 | 0.02 | - | Futu live |
+| Firstrade | GEV | 9.0 | 945.0 USD | 836.95 USD | 7533 USD | 1.9% | -972 USD | -11.4% | 0.4 | 0.05 | - | Futu live |
+| Firstrade | QQQM | 86.3518 | 299.4 USD | 273.25 USD | 23596 USD | 5.9% | -2258 USD | -8.7% | 0.4 | 0.12 | - | Futu live |
 
 * 📊 總資產估值 (FX→USD, 已 exclude 媽媽資產): **$403,171**
 * 🎯 90/10 陣型評估 (CK auth 2026-07-14):
@@ -58,15 +58,15 @@ note: 此檔由腳本自動生成，策略筆記請改 CK.md
 
 | 代號 | 最新價 | IV Rank | Vol/30dAvg | 下次財報 |
 | :--- | ---: | ---: | ---: | :--- |
-| SPCX | $139.25 | 0.4 | 0.05 | - |
+| SPCX | $139.17 | 0.4 | 0.05 | - |
 | P | $111.62 | 0.8 | 0.57 | - |
-| AVGO | $341.20 | 60.8 | 0.04 | - |
-| QQQM | $273.57 | 0.4 | 0.12 | - |
-| URA | $31.02 | 0.2 | 0.03 | - |
+| AVGO | $340.18 | 61.1 | 0.04 | - |
+| QQQM | $273.22 | 0.4 | 0.12 | - |
+| URA | $31.00 | 0.1 | 0.03 | - |
 
 ## 四、 宏觀與風險雷達 (Macro Risk Radar) *v4.1 升級*
 * MOVE Index: 89.43 (債市恐慌指標, >100=緊張)
-* VIX (標普恐慌指數): 20.12 | VIX9D (9日短期): 17.76 | VIX9D/VIX Ratio: 0.88 (Ratio>1=短期恐慌升溫)
+* VIX (標普恐慌指數): 20.13 | VIX9D (9日短期): 17.76 | VIX9D/VIX Ratio: 0.88 (Ratio>1=短期恐慌升溫)
 * PCC (Put/Call Ratio 全市場): None ( >1.2=極端恐慌/超賣反彈機會; <0.7=極端貪婪/頂部風險 )
 * Sahm Rule: 0.0% (衰退指標, >0.5%=衰退信號)
 * High-Yield Spread: 3.51% (信用違約風險, >6%=壓力)

@@ -1,19 +1,19 @@
 ---
 title: CK 投資組合最新數據包 (自動每日更新)
-updated: 2026-12-03 09:10:08 HKT
+updated: 2026-12-03 09:13:31 HKT
 source: portfolio_datapack.py (cron 06:00)
 auto: true
 note: 此檔由腳本自動生成，策略筆記請改 CK.md
 ---
 
 === [CK PORTFOLIO MAX DATA PACK v4.1] ===
-* 數據提取時間 (HKT): 2026-12-03 09:09:47
+* 數據提取時間 (HKT): 2026-12-03 09:13:23
 
 ## 一、 賬戶資金與流動性全景 (Liquidity & Buying Power) *v4.1 修復版*
 * Futu 賬戶 (HKD/USD) — OpenD 即時:
   * 總資產估值: HKD 0 / USD 67,386
   * **實時現金結餘: USD 0 / HKD 0**
-  * 剩餘購買力: 673,804 HKD+USD
+  * 剩餘購買力: 673,980 HKD+USD
 * IB 賬戶 (HKD/USD) — Flex Web Service (每日 02:10 HKT snapshot):
   * 總資產估值: USD 301,528 (約 HKD 2,351,919) [報表日 2026-12-01, 落後 2 日 ⚠️ 資料落後; 同步於 2026-12-03T09:10]
   * 現金結餘: HKD -0 / USD 7,216
@@ -29,10 +29,10 @@ note: 此檔由腳本自動生成，策略筆記請改 CK.md
 ## 二、 實時持倉深度透視 + 微觀結構 X 光 (Full Positions + Micro-Structure) *v4.1*
 | 賬戶 | 代號 | 股數 | 平均成本 | 最新市價 | 市值 | 佔總資產% | 累計P&L | 累計P&L% | IV Rank | Vol/30dAvg | 下次財報 | 數據來源 |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| Futu | US.SCHD | 588.0 | 30.206 USD | 35.6 USD | 20933 USD | 5.2% | 3172 USD | 17.9% | 16.2 | 1.1 | - | live-OpenD |
-| Futu | US.QQQM | 35.0 | 240.873 USD | 273.68 USD | 9579 USD | 2.4% | 1148 USD | 13.6% | 24.4 | 0.85 | - | live-OpenD |
-| Futu | US.AVGO | 51.0 | 370.35 USD | 338.0 USD | 17238 USD | 4.3% | -1650 USD | -8.7% | 62.0 | 0.65 | - | live-OpenD |
-| Futu | US.AAPL | 56.0 | 305.56 USD | 350.65 USD | 19636 USD | 4.9% | 2525 USD | 14.8% | 25.9 | 0.69 | - | live-OpenD |
+| Futu | US.SCHD | 588.0 | 30.206 USD | 35.62 USD | 20945 USD | 5.2% | 3184 USD | 17.9% | 16.2 | 1.1 | - | live-OpenD |
+| Futu | US.QQQM | 35.0 | 240.873 USD | 273.5 USD | 9572 USD | 2.4% | 1142 USD | 13.6% | 24.4 | 0.85 | - | live-OpenD |
+| Futu | US.AVGO | 51.0 | 370.35 USD | 338.11 USD | 17244 USD | 4.3% | -1644 USD | -8.7% | 62.0 | 0.65 | - | live-OpenD |
+| Futu | US.AAPL | 56.0 | 305.56 USD | 350.85 USD | 19648 USD | 4.9% | 2536 USD | 14.8% | 25.9 | 0.69 | - | live-OpenD |
 | IB | GRID | 218.0 | 196.402405573 USD | 161.2 USD | 35142 USD | 8.7% | - | - | 35.7 | 3.86 | - | Flex(2026-12-01) |
 | IB | PLTR | 227.0 | 131.423413062 USD | 180.55 USD | 40985 USD | 10.2% | - | - | 60.2 | 0.75 | - | Flex(2026-12-01) |
 | IB | QQQM | 434.0 | 249.066141779 USD | 275.85 USD | 119719 USD | 29.7% | - | - | 24.4 | 0.85 | - | Flex(2026-12-01) |
@@ -44,9 +44,9 @@ note: 此檔由腳本自動生成，策略筆記請改 CK.md
 | Firstrade | GEV | 9.0 | 945.0 USD | 990.29 USD | 8913 USD | 2.2% | - | - | 67.4 | 0.93 | - | Stmt(20260731) |
 | Firstrade | QQQM | 86.3518 | 299.4 USD | 283.29 USD | 24463 USD | 6.1% | - | - | 24.4 | 0.85 | - | Stmt(20260731) |
 
-* 📊 總資產估值 (FX→USD, 已 exclude 媽媽資產): **$402,693**
+* 📊 總資產估值 (FX→USD, 已 exclude 媽媽資產): **$402,715**
 * 🎯 90/10 陣型評估 (CK auth 2026-07-14):
-  - 增長 (growth): $363,838 = **90.4%** | 目標 90% | drift +0.4% ✅
+  - 增長 (growth): $363,860 = **90.4%** | 目標 90% | drift +0.4% ✅
   - 防禦 (defense: SGOV+現金): $46,526 = **11.6%** | 目標 10% | drift +1.6% ⚠️ 超配
   - 戶口現金: $7,671
 
